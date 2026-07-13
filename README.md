@@ -45,8 +45,6 @@ We integrated Appwrite as a Backend-as-a-Service (BaaS) for real-time cloud data
 - **Graceful Fallback**: If Appwrite is not configured in `.env`, the app falls back automatically to `localStorage` and shows a warning alert banner with instructions.
 - **Status Indicator**: Sidebar includes an automatic visual status card stating whether the application is running in "Local Offline Mode" or "Appwrite Connected" cloud synchronization.
 
-Here is the dashboard showcasing the offline notice banner and status card:
-
 
 
 
