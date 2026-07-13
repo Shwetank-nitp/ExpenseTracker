@@ -38,16 +38,6 @@ We have successfully built and verified the **Expense Pro** Expense Tracker Reac
 
 ---
 
-## Visual Verification
-
-Here is the premium dashboard preview:
-
-![Expense Pro Dashboard](/C:/Users/Shwetank Rai/.gemini/antigravity-ide/brain/14a2b5e7-404e-42cd-aa9d-fbf4f19aa559/main_dashboard_1783657604150.png)
-
-Here is the newly polished form preview:
-
-![Expense Pro Polished Form](/C:/Users/Shwetank Rai/.gemini/antigravity-ide/brain/14a2b5e7-404e-42cd-aa9d-fbf4f19aa559/expense_form_polish_1783657962299.png)
-
 ## Appwrite Backend Integration
 
 We integrated Appwrite as a Backend-as-a-Service (BaaS) for real-time cloud data storage:
@@ -56,8 +46,6 @@ We integrated Appwrite as a Backend-as-a-Service (BaaS) for real-time cloud data
 - **Status Indicator**: Sidebar includes an automatic visual status card stating whether the application is running in "Local Offline Mode" or "Appwrite Connected" cloud synchronization.
 
 Here is the dashboard showcasing the offline notice banner and status card:
-
-![Expense Pro Appwrite Fallback Mode](/C:/Users/Shwetank Rai/.gemini/antigravity-ide/brain/14a2b5e7-404e-42cd-aa9d-fbf4f19aa559/offline_mode_status_1783658853252.png)
 
 
 
