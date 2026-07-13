@@ -232,7 +232,7 @@ function App() {
           <div className="logo-icon">
             <Wallet size={20} />
           </div>
-          <span className="logo-text">AURA SPEND</span>
+          <span className="logo-text">EXPENSE PRO</span>
         </div>
 
         <nav>
@@ -282,7 +282,7 @@ function App() {
         </div>
 
         <div className="sidebar-footer" style={{ marginTop: '1.5rem' }}>
-          <p>© 2026 Aura Spend Inc.</p>
+          <p>© 2026 Expense Pro Inc.</p>
           <p style={{ marginTop: '0.25rem', fontSize: '0.7rem' }}>Premium Expense Management</p>
         </div>
       </aside>
